@@ -12,8 +12,8 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/iTsM4D/iTsM4D/output/snake-dark.svg">
-    <img src="https://raw.githubusercontent.com/iTsM4D/iTsM4D/output/snake.svg" alt="Snake eating my GitHub contribution graph">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/victormatheuspereira/victormatheuspereira/output/snake-dark.svg">
+    <img src="https://raw.githubusercontent.com/victormatheuspereira/victormatheuspereira/output/snake.svg" alt="Snake eating my GitHub contribution graph">
   </picture>
 </p>
 
@@ -67,14 +67,14 @@
 
 | Project | What it is | Built with |
 | --- | --- | --- |
-| [MIDIA+](https://github.com/iTsM4D/midia-plus) | Terminal app for bulk clean-up of your own Instagram and Facebook, on Mac and Windows | JavaScript, Node.js, Playwright |
-| [E&#8209;commerce](https://github.com/iTsM4D/tcce-commerce) | Online store project | PHP, Laravel, SCSS |
+| [MIDIA+](https://github.com/victormatheuspereira/midia-plus) | Terminal app for bulk clean-up of your own Instagram and Facebook, on Mac and Windows | JavaScript, Node.js, Playwright |
+| [E&#8209;commerce](https://github.com/victormatheuspereira/tcce-commerce) | Online store project | PHP, Laravel, SCSS |
 
 ## Most used languages
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/iTsM4D/iTsM4D/output/langs-dark.svg">
-    <img src="https://raw.githubusercontent.com/iTsM4D/iTsM4D/output/langs.svg" alt="Most used languages in my public repositories">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/victormatheuspereira/victormatheuspereira/output/langs-dark.svg">
+    <img src="https://raw.githubusercontent.com/victormatheuspereira/victormatheuspereira/output/langs.svg" alt="Most used languages in my public repositories">
   </picture>
 </p>
