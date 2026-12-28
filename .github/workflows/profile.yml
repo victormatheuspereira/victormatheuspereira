@@ -29,23 +29,45 @@ jobs:
             dist/snake.svg
             dist/snake-dark.svg?palette=github-dark
 
-      - name: Generate languages card (light)
+      - name: Generate stats card
+        uses: stats-organization/github-readme-stats-action@v2
+        with:
+          card: stats
+          options: username=${{ github.repository_owner }}&show_icons=true&hide_rank=true&theme=tokyonight&disable_animations=true
+          path: dist/stats.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+          fail_on_error: true
+
+      - name: Generate langs card
         uses: stats-organization/github-readme-stats-action@v2
         with:
           card: top-langs
-          options: username=${{ github.repository_owner }}&layout=compact&langs_count=8&exclude_repo=tcce-commerce&hide=hack,batchfile&hide_border=true&hide_title=true&disable_animations=true&bg_color=00000000&title_color=0969da&text_color=1f2328
+          options: username=${{ github.repository_owner }}&layout=compact&langs_count=6&exclude_repo=tcce-commerce&hide=hack,batchfile&theme=tokyonight&disable_animations=true
           path: dist/langs.svg
           token: ${{ secrets.GITHUB_TOKEN }}
           fail_on_error: true
 
-      - name: Generate languages card (dark)
+      - name: Generate midia-plus card
         uses: stats-organization/github-readme-stats-action@v2
         with:
-          card: top-langs
-          options: username=${{ github.repository_owner }}&layout=compact&langs_count=8&exclude_repo=tcce-commerce&hide=hack,batchfile&hide_border=true&hide_title=true&disable_animations=true&bg_color=00000000&title_color=58a6ff&text_color=e6edf3
-          path: dist/langs-dark.svg
+          card: pin
+          options: username=${{ github.repository_owner }}&repo=midia-plus&theme=tokyonight&disable_animations=true
+          path: dist/midia-plus.svg
           token: ${{ secrets.GITHUB_TOKEN }}
           fail_on_error: true
+
+      # Third-party images: save a copy, and keep the previous one if the service is down
+      - name: Save streak and quote
+        run: |
+          save() {
+            if curl -fsSL --retry 2 --max-time 20 "$2" -o "$1.svg" && grep -q '<svg' "$1.svg"; then return; fi
+            echo "::warning::$1 service unavailable, keeping the previous image"
+            curl -fsSL "https://raw.githubusercontent.com/${GITHUB_REPOSITORY}/output/$1.svg" -o "$1.svg"
+          }
+          save streak "https://streak-stats.demolab.com?user=${GITHUB_REPOSITORY_OWNER}&theme=tokyonight"
+          save quote "https://quotes-github-readme.vercel.app/api?type=vertical&theme=tokyonight"
+          sudo chown -R "$USER" dist
+          mv streak.svg quote.svg dist/
 
       # Images live in the "output" branch, so main keeps a clean history
       - name: Publish images
