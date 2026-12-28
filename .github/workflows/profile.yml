@@ -33,7 +33,7 @@ jobs:
         uses: stats-organization/github-readme-stats-action@v2
         with:
           card: top-langs
-          options: username=${{ github.repository_owner }}&layout=compact&langs_count=8&hide=hack,batchfile&hide_border=true&hide_title=true&disable_animations=true&bg_color=00000000&title_color=0969da&text_color=1f2328
+          options: username=${{ github.repository_owner }}&layout=compact&langs_count=8&exclude_repo=tcce-commerce&hide=hack,batchfile&hide_border=true&hide_title=true&disable_animations=true&bg_color=00000000&title_color=0969da&text_color=1f2328
           path: dist/langs.svg
           token: ${{ secrets.GITHUB_TOKEN }}
           fail_on_error: true
@@ -42,7 +42,7 @@ jobs:
         uses: stats-organization/github-readme-stats-action@v2
         with:
           card: top-langs
-          options: username=${{ github.repository_owner }}&layout=compact&langs_count=8&hide=hack,batchfile&hide_border=true&hide_title=true&disable_animations=true&bg_color=00000000&title_color=58a6ff&text_color=e6edf3
+          options: username=${{ github.repository_owner }}&layout=compact&langs_count=8&exclude_repo=tcce-commerce&hide=hack,batchfile&hide_border=true&hide_title=true&disable_animations=true&bg_color=00000000&title_color=58a6ff&text_color=e6edf3
           path: dist/langs-dark.svg
           token: ${{ secrets.GITHUB_TOKEN }}
           fail_on_error: true

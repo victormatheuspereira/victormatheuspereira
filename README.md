@@ -1,7 +1,8 @@
 <h1 align="center">Victor Matheus Pereira</h1>
 
 <p align="center">
-  <strong>Web Developer</strong> · Internet Systems, UNIALFA · Paraná, Brazil
+  <strong>Web Developer &amp; AI Developer</strong><br>
+  Internet Systems, UNIALFA · Paraná, Brazil
 </p>
 
 <p align="center">
@@ -16,6 +17,14 @@
     <img src="https://raw.githubusercontent.com/victormatheuspereira/victormatheuspereira/output/snake.svg" alt="Snake eating my GitHub contribution graph">
   </picture>
 </p>
+
+## About me
+
+I'm a web developer who builds with AI. I work with JavaScript, TypeScript, React, Node.js and PHP, and I use AI coding agents as part of my daily workflow, from planning to code, tests and documentation.
+
+- **Web development:** front-end and back-end for web applications
+- **AI-assisted programming:** building software with coding agents such as Claude Code
+- **Automation:** tools that take over repetitive work, like [MIDIA+](https://github.com/victormatheuspereira/midia-plus)
 
 ## My Tech Stacks
 
@@ -36,10 +45,16 @@
     <td><strong>Back-end</strong></td>
     <td>
       <img src="assets/icons/php.svg" width="36" height="36" alt="PHP" title="PHP">&nbsp;
-      <img src="assets/icons/laravel.svg" width="36" height="36" alt="Laravel" title="Laravel">&nbsp;
       <img src="assets/icons/nodejs.svg" width="36" height="36" alt="Node.js" title="Node.js">&nbsp;
       <img src="assets/icons/python.svg" width="36" height="36" alt="Python" title="Python">&nbsp;
       <img src="assets/icons/cplusplus.svg" width="36" height="36" alt="C++" title="C++">
+    </td>
+  </tr>
+  <tr>
+    <td><strong>AI &amp; automation</strong></td>
+    <td>
+      <img src="assets/icons/claudecode.svg" width="36" height="36" alt="Claude Code" title="Claude Code">&nbsp;
+      <img src="assets/icons/playwright.svg" width="36" height="36" alt="Playwright" title="Playwright">
     </td>
   </tr>
   <tr>
@@ -67,8 +82,8 @@
 
 | Project | What it is | Built with |
 | --- | --- | --- |
-| [MIDIA+](https://github.com/victormatheuspereira/midia-plus) | Terminal app for bulk clean-up of your own Instagram and Facebook, on Mac and Windows | JavaScript, Node.js, Playwright |
-| [E&#8209;commerce](https://github.com/victormatheuspereira/tcce-commerce) | Online store project | PHP, Laravel, SCSS |
+| [MIDIA+](https://github.com/victormatheuspereira/midia-plus) | Terminal app for bulk clean-up of your own Instagram and Facebook, with a browser automated by Playwright. For Mac and Windows | JavaScript, Node.js, Playwright |
+| BussRoute (private) | Hackathon project: web app that makes public transport information easier to follow | React, TypeScript, Vite, Node.js |
 
 ## Most used languages
 
