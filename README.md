@@ -89,8 +89,8 @@
 <h2 align="center">⭐ Featured Project &nbsp;·&nbsp; ✍️ Random Dev Quote</h2>
 
 <p align="center">
-  <a href="https://github.com/victormatheuspereira/midia-plus"><img src="https://raw.githubusercontent.com/victormatheuspereira/victormatheuspereira/output/midia-plus.svg" alt="MIDIA+ repository"></a>
-  <img src="https://raw.githubusercontent.com/victormatheuspereira/victormatheuspereira/output/quote.svg" alt="Random developer quote">
+  <a href="https://github.com/victormatheuspereira/midia-plus"><img align="middle" src="https://raw.githubusercontent.com/victormatheuspereira/victormatheuspereira/output/midia-plus.svg" alt="MIDIA+ repository"></a>
+  <img align="middle" src="https://raw.githubusercontent.com/victormatheuspereira/victormatheuspereira/output/quote.svg" alt="Random developer quote">
 </p>
 
 <img src="assets/footer.svg" width="100%" alt="City skyline at night">
